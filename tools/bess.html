@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔋 BESS — Armazenamento de Energia — Jean Energy Hub</title>
+<meta name="description" content="Calculadora BESS: energia útil, autonomia, DoD, eficiência round-trip, ciclos e degradação.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="../index.html">JEAN<span>·</span>ENERGY<span>·</span>HUB</a>
+<div class="links">
+<a href="../index.html#areas">Áreas</a>
+<a href="../index.html#ferramentas">Ferramentas</a>
+<a href="../index.html#vendas">Vendas &amp; Conteúdo</a>
+<a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">GitHub</a>
+</div></nav></div></header>
+
+<main><div class="wrap tool">
+<p class="kicker">Ferramenta · Jean Energy Hub</p>
+<h1 style="font-size:2.2rem">🔋 BESS — Armazenamento de Energia</h1>
+<p class="lead">Dimensione e avalie um sistema de baterias: energia realmente entregue, autonomia na carga e perda de capacidade ao longo dos anos.</p>
+<div class="panel"><form class="form" id="bess-form" onsubmit="return false">
+<label>Potência de descarga (kW)<input id="b-pot" type="number" step="any" value="100"></label><label>Capacidade nominal (kWh)<input id="b-cap" type="number" step="any" value="215"></label><label>Profundidade de descarga — DoD (%)<input id="b-dod" type="number" step="any" value="90"></label><label>Eficiência round-trip (%)<input id="b-ef" type="number" step="any" value="88"></label><label>Ciclos por ano<input id="b-ciclos" type="number" step="any" value="300"></label><label>Degradação anual (%)<input id="b-deg" type="number" step="any" value="2"></label>
+</form>
+<div class="results"><div class="res"><div class="k">Energia útil (DoD)</div><div class="v " id="r-util">—</div></div><div class="res"><div class="k">Energia entregue/ciclo</div><div class="v green" id="r-entregue">—</div></div><div class="res"><div class="k">Autonomia na potência</div><div class="v amber" id="r-autonomia">—</div></div><div class="res"><div class="k">Taxa de descarga</div><div class="v " id="r-taxa">—</div></div><div class="res"><div class="k">Energia entregue/ano</div><div class="v " id="r-ano">—</div></div><div class="res"><div class="k">Capacidade em 5 anos</div><div class="v " id="r-cap5">—</div></div><div class="res"><div class="k">Capacidade em 10 anos</div><div class="v " id="r-cap10">—</div></div></div>
+<p class="note">Energia útil = capacidade × DoD. Energia entregue = útil × eficiência round-trip. Autonomia = energia entregue ÷ potência. Degradação composta ano a ano. Valores de estimativa — confirme com a ficha do fabricante (temperatura, taxa C e garantia afetam o resultado).</p>
+</div>
+
+<p style="margin-top:22px"><a href="../index.html#ferramentas">← Todas as ferramentas</a></p>
+</div></main>
+<script src="../assets/tools.js"></script>
+<footer><div class="wrap">
+<p><b>Jean Emanoel Melo Moreira</b> · O&amp;M e manutenção em energia — solar, eólica, BESS, datacenter e infraestrutura crítica.</p>
+<p>GitHub: <a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">github.com/jeanmelomoreira-ops</a> · Ferramentas de estimativa: valide sempre com o projeto e as normas aplicáveis.</p>
+</div></footer>
+</body>
+</html>

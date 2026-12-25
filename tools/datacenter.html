@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🖥️ Datacenter & Infraestrutura Crítica — Jean Energy Hub</title>
+<meta name="description" content="Calculadora de datacenter: PUE, DCiE, energia total, custo mensal e redundância N, N+1, 2N.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="../index.html">JEAN<span>·</span>ENERGY<span>·</span>HUB</a>
+<div class="links">
+<a href="../index.html#areas">Áreas</a>
+<a href="../index.html#ferramentas">Ferramentas</a>
+<a href="../index.html#vendas">Vendas &amp; Conteúdo</a>
+<a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">GitHub</a>
+</div></nav></div></header>
+
+<main><div class="wrap tool">
+<p class="kicker">Ferramenta · Jean Energy Hub</p>
+<h1 style="font-size:2.2rem">🖥️ Datacenter & Infraestrutura Crítica</h1>
+<p class="lead">Avalie a eficiência energética de um datacenter: quanto da energia vai para TI e quanto se perde em climatização e distribuição.</p>
+<div class="panel"><form class="form" id="datacenter-form" onsubmit="return false">
+<label>Carga de TI (kW)<input id="d-it" type="number" step="any" value="500"></label><label>PUE (ex.: 1,4)<input id="d-pue" type="number" step="any" value="1.4"></label><label>Tarifa de energia (R$/kWh)<input id="d-tarifa" type="number" step="any" value="0.85"></label><label>Redundância<select id="d-red"><option>N</option><option selected>N+1</option><option>2N</option></select></label>
+</form>
+<div class="results"><div class="res"><div class="k">Potência total da instalação</div><div class="v amber" id="r-total">—</div></div><div class="res"><div class="k">Overhead (clima+perdas)</div><div class="v " id="r-over">—</div></div><div class="res"><div class="k">DCiE (eficiência)</div><div class="v " id="r-dcie">—</div></div><div class="res"><div class="k">Consumo mensal</div><div class="v " id="r-mes">—</div></div><div class="res"><div class="k">Custo mensal de energia</div><div class="v green" id="r-custo">—</div></div><div class="res"><div class="k">Consumo anual</div><div class="v " id="r-ano">—</div></div><div class="res"><div class="k">Capacidade instalada (redundância)</div><div class="v " id="r-cap">—</div></div></div>
+<p class="note">PUE = energia total ÷ energia de TI (1,0 é o ideal teórico; datacenters eficientes operam entre 1,2 e 1,5). DCiE = 1 ÷ PUE.</p>
+</div>
+<div class="panel"><h3>Redundância explicada</h3>
+<table><tr><th>Modelo</th><th>Como funciona</th><th>Capacidade instalada*</th></tr>
+<tr><td><b>N</b></td><td>Sem reserva: qualquer falha de UPS/gerador/clima pode derrubar a carga.</td><td>1× a carga</td></tr>
+<tr><td><b>N+1</b></td><td>Um módulo reserva além do necessário: tolera a falha ou manutenção de um equipamento.</td><td>≈1,5× a carga (estimativa)</td></tr>
+<tr><td><b>2N</b></td><td>Dois sistemas completos e independentes (A e B): máxima tolerância a falhas.</td><td>2× a carga</td></tr></table>
+<p class="note">*Estimativa simplificada para a calculadora; o dimensionamento real depende do tamanho dos módulos e da topologia.</p></div>
+<p style="margin-top:22px"><a href="../index.html#ferramentas">← Todas as ferramentas</a></p>
+</div></main>
+<script src="../assets/tools.js"></script>
+<footer><div class="wrap">
+<p><b>Jean Emanoel Melo Moreira</b> · O&amp;M e manutenção em energia — solar, eólica, BESS, datacenter e infraestrutura crítica.</p>
+<p>GitHub: <a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">github.com/jeanmelomoreira-ops</a> · Ferramentas de estimativa: valide sempre com o projeto e as normas aplicáveis.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☀️ Solar Fotovoltaica — Jean Energy Hub</title>
+<meta name="description" content="Calculadora solar: geração diária, mensal e anual, performance ratio e receita estimada.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="../index.html">JEAN<span>·</span>ENERGY<span>·</span>HUB</a>
+<div class="links">
+<a href="../index.html#areas">Áreas</a>
+<a href="../index.html#ferramentas">Ferramentas</a>
+<a href="../index.html#vendas">Vendas &amp; Conteúdo</a>
+<a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">GitHub</a>
+</div></nav></div></header>
+
+<main><div class="wrap tool">
+<p class="kicker">Ferramenta · Jean Energy Hub</p>
+<h1 style="font-size:2.2rem">☀️ Solar Fotovoltaica</h1>
+<p class="lead">Estime a geração de uma usina ou sistema fotovoltaico a partir da potência instalada, irradiação local (HSP) e performance ratio.</p>
+<div class="panel"><form class="form" id="solar-form" onsubmit="return false">
+<label>Potência instalada (kWp)<input id="s-pot" type="number" step="any" value="1000"></label><label>Irradiação média (HSP/dia)<input id="s-hsp" type="number" step="any" value="5.5"></label><label>Performance ratio — PR (%)<input id="s-pr" type="number" step="any" value="80"></label><label>Tarifa / preço da energia (R$/kWh)<input id="s-tarifa" type="number" step="any" value="0.75"></label><label>Degradação anual dos módulos (%)<input id="s-deg" type="number" step="any" value="0.5"></label>
+</form>
+<div class="results"><div class="res"><div class="k">Geração diária</div><div class="v " id="r-dia">—</div></div><div class="res"><div class="k">Geração mensal</div><div class="v " id="r-mes">—</div></div><div class="res"><div class="k">Geração anual</div><div class="v green" id="r-ano">—</div></div><div class="res"><div class="k">Fator de capacidade</div><div class="v " id="r-fc">—</div></div><div class="res"><div class="k">Receita/ano estimada</div><div class="v amber" id="r-receita">—</div></div><div class="res"><div class="k">Geração em 25 anos</div><div class="v " id="r-25">—</div></div></div>
+<p class="note">Geração diária = potência (kWp) × HSP × PR. HSP típico no Nordeste brasileiro: 5,0–6,0 h/dia. PR típico de usinas bem operadas: 78–85%. Receita bruta, sem impostos, O&M e indisponibilidade.</p>
+</div>
+
+<p style="margin-top:22px"><a href="../index.html#ferramentas">← Todas as ferramentas</a></p>
+</div></main>
+<script src="../assets/tools.js"></script>
+<footer><div class="wrap">
+<p><b>Jean Emanoel Melo Moreira</b> · O&amp;M e manutenção em energia — solar, eólica, BESS, datacenter e infraestrutura crítica.</p>
+<p>GitHub: <a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">github.com/jeanmelomoreira-ops</a> · Ferramentas de estimativa: valide sempre com o projeto e as normas aplicáveis.</p>
+</div></footer>
+</body>
+</html>

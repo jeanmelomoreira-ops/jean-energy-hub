@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🛒 Vendas & Conteúdo — Jean Energy Hub</title>
+<meta name="description" content="Calculadora de margem e preço para TikTok Shop/e-commerce e gerador de roteiros e posts para TikTok e LinkedIn.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="../index.html">JEAN<span>·</span>ENERGY<span>·</span>HUB</a>
+<div class="links">
+<a href="../index.html#areas">Áreas</a>
+<a href="../index.html#ferramentas">Ferramentas</a>
+<a href="../index.html#vendas">Vendas &amp; Conteúdo</a>
+<a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">GitHub</a>
+</div></nav></div></header>
+
+<main><div class="wrap tool">
+<p class="kicker">Ferramenta · Jean Energy Hub</p>
+<h1 style="font-size:2.2rem">🛒 Vendas & Conteúdo</h1>
+<p class="lead">Precifique sem prejuízo: o preço de venda já considera custo, frete, comissão da plataforma, taxas e a margem que você quer — e gere roteiros e posts prontos para adaptar.</p>
+<div class="panel"><form class="form" id="vendas-form" onsubmit="return false">
+<label>Custo do produto (R$)<input id="v-custo" type="number" step="any" value="50"></label><label>Frete / envio (R$)<input id="v-frete" type="number" step="any" value="12"></label><label>Comissão da plataforma (%)<input id="v-comissao" type="number" step="any" value="12"></label><label>Outras taxas fixas (R$)<input id="v-taxa" type="number" step="any" value="3"></label><label>Margem de lucro desejada (%)<input id="v-margem" type="number" step="any" value="25"></label>
+</form>
+<div class="results"><div class="res"><div class="k">Preço de venda</div><div class="v green" id="r-preco">—</div></div><div class="res"><div class="k">Lucro por venda</div><div class="v amber" id="r-lucro">—</div></div><div class="res"><div class="k">Comissão da plataforma</div><div class="v " id="r-comissao">—</div></div><div class="res"><div class="k">Markup sobre o custo</div><div class="v " id="r-markup">—</div></div></div>
+<p class="note">Preço = (custo + frete + taxas) ÷ (1 − comissão% − margem%). Assim, a margem é sobre o preço final — não sobre o custo. Confira a comissão vigente da sua categoria no TikTok Shop antes de anunciar.</p>
+</div>
+<div class="panel"><h3>🎬 Gerador de roteiro / post</h3>
+<form class="form" id="gerador-form" onsubmit="return false">
+<label>Canal<select id="g-canal"><option value="tiktok">TikTok Shop (roteiro de vídeo)</option><option value="linkedin">LinkedIn (post)</option></select></label>
+<label>Produto / tema<input id="g-produto" type="text" placeholder="Ex.: robô aspirador com base autolimpante"></label>
+<label>Benefício principal<input id="g-beneficio" type="text" placeholder="Ex.: limpa a casa sozinho enquanto você trabalha"></label>
+<label>Dor / problema que resolve<input id="g-dor" type="text" placeholder="Ex.: perder horas varrendo e passando pano"></label>
+<label>Chamada para ação (CTA)<input id="g-cta" type="text" placeholder="Ex.: Garanta o seu pelo link — estoque limitado!"></label>
+</form>
+<label style="margin-top:16px">Texto gerado<textarea class="out" id="g-out" readonly></textarea></label>
+<button class="btn" id="g-copy" type="button" style="margin-top:14px">Copiar texto</button>
+<p class="note">Ajuste os campos e o texto se atualiza na hora. Personalize com sua experiência real antes de publicar — autenticidade vende mais que template.</p>
+</div>
+<p style="margin-top:22px"><a href="../index.html#ferramentas">← Todas as ferramentas</a></p>
+</div></main>
+<script src="../assets/tools.js"></script>
+<footer><div class="wrap">
+<p><b>Jean Emanoel Melo Moreira</b> · O&amp;M e manutenção em energia — solar, eólica, BESS, datacenter e infraestrutura crítica.</p>
+<p>GitHub: <a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">github.com/jeanmelomoreira-ops</a> · Ferramentas de estimativa: valide sempre com o projeto e as normas aplicáveis.</p>
+</div></footer>
+</body>
+</html>

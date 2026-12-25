@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🛠️ O&M — KPIs de Manutenção — Jean Energy Hub</title>
+<meta name="description" content="Calculadora de KPIs de manutenção: disponibilidade, MTBF e MTTR.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="../index.html">JEAN<span>·</span>ENERGY<span>·</span>HUB</a>
+<div class="links">
+<a href="../index.html#areas">Áreas</a>
+<a href="../index.html#ferramentas">Ferramentas</a>
+<a href="../index.html#vendas">Vendas &amp; Conteúdo</a>
+<a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">GitHub</a>
+</div></nav></div></header>
+
+<main><div class="wrap tool">
+<p class="kicker">Ferramenta · Jean Energy Hub</p>
+<h1 style="font-size:2.2rem">🛠️ O&M — KPIs de Manutenção</h1>
+<p class="lead">Meça a saúde da operação: disponibilidade do ativo, tempo médio entre falhas (MTBF) e tempo médio de reparo (MTTR).</p>
+<div class="panel"><form class="form" id="om-form" onsubmit="return false">
+<label>Horas operando no período (h)<input id="o-horas" type="number" step="any" value="720"></label><label>Número de falhas<input id="o-falhas" type="number" step="1" value="4"></label><label>Horas totais de reparo corretivo (h)<input id="o-reparo" type="number" step="any" value="18"></label><label>Horas de parada planejada (h)<input id="o-planejado" type="number" step="any" value="12"></label>
+</form>
+<div class="results"><div class="res"><div class="k">Disponibilidade (corretiva)</div><div class="v green" id="r-disp">—</div></div><div class="res"><div class="k">Disponibilidade total</div><div class="v " id="r-disp-plan">—</div></div><div class="res"><div class="k">MTBF — entre falhas</div><div class="v amber" id="r-mtbf">—</div></div><div class="res"><div class="k">MTTR — tempo de reparo</div><div class="v " id="r-mttr">—</div></div><div class="res"><div class="k">Indisponibilidade total</div><div class="v " id="r-indisp">—</div></div></div>
+<p class="note">MTBF = horas operando ÷ nº de falhas. MTTR = horas de reparo ÷ nº de falhas. Disponibilidade = MTBF ÷ (MTBF + MTTR). Use o mesmo período (mês, trimestre, ano) em todos os campos.</p>
+</div>
+
+<p style="margin-top:22px"><a href="../index.html#ferramentas">← Todas as ferramentas</a></p>
+</div></main>
+<script src="../assets/tools.js"></script>
+<footer><div class="wrap">
+<p><b>Jean Emanoel Melo Moreira</b> · O&amp;M e manutenção em energia — solar, eólica, BESS, datacenter e infraestrutura crítica.</p>
+<p>GitHub: <a href="https://github.com/jeanmelomoreira-ops" target="_blank" rel="noopener">github.com/jeanmelomoreira-ops</a> · Ferramentas de estimativa: valide sempre com o projeto e as normas aplicáveis.</p>
+</div></footer>
+</body>
+</html>
